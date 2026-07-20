@@ -1,0 +1,17 @@
+# Raw data — never commit (restricted-access health data / private cohort data)
+data/
+*.csv
+*.xlsx
+*.xls
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# OS
+.DS_Store

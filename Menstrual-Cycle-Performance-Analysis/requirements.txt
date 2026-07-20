@@ -1,0 +1,10 @@
+# Core analysis
+pandas>=2.0
+matplotlib>=3.7
+seaborn>=0.12
+
+# Required by pandas.read_excel() to read datset_soccer.xlsx
+openpyxl>=3.1
+
+# To open and run project_english.ipynb
+jupyter>=1.0
